@@ -6,7 +6,7 @@
 - 最新版はこのリポジトリの `LinkOpen.apk` です（版の番号は `version.json`）
 - アプリの「最新版を確認して更新」や、操作画面の「アプリを更新」は、ここのファイルを見に来ます
   - `LinkOpen.apk` … アプリ本体
-  - `version.json` … 版の番号（例：`{"versionCode":17,"versionName":"3.0"}`）
+  - `version.json` … 版の番号（例：`{"versionCode":18,"versionName":"3.1"}`）
 
 ## v3.0 から署名の鍵が変わりました
 - v2.5以前が入っている端末は、アプリ内の更新では v3.0 に上げられません。一度アンインストールしてから LinkOpen.apk を入れてください
